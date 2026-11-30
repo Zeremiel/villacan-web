@@ -39,12 +39,59 @@ window.VILLACAN = {
   */
   perros: [
     {
+      nombre: "Klaus",
+      destacado: true,
+      descripcion: "Pastor alemán y gran aficionado a los paseos por el campo.",
+      fotos: [
+        { archivo: "img/perros/klaus/klaus-1.jpg", texto: "¡Posando en el parque!" },
+        { archivo: "img/perros/klaus/klaus-2.jpg", texto: "Atento a la cámara" },
+        { archivo: "img/perros/klaus/klaus-3.jpg", texto: "Klaus en casa" },
+        { archivo: "img/perros/klaus/klaus-4.jpg", texto: "Mirada de bueno" },
+        { archivo: "img/perros/klaus/klaus-5.jpg", texto: "Explorando el campo" },
+        { archivo: "img/perros/klaus/klaus-6.jpg", texto: "Con su palo, feliz" },
+        { archivo: "img/perros/klaus/klaus-7.jpg", texto: "Paseo por el parque" }
+      ]
+    },
+    {
       nombre: "Camarón",
       destacado: true,
       descripcion: "Fan de la pelota y de las siestas largas.",
       fotos: [
         { archivo: "img/perros/camaron/camaron-pelota.jpg", texto: "¿Jugamos? ¡La pelota es mía!" },
-        { archivo: "img/perros/camaron/camaron-durmiendo.jpg", texto: "Siesta después de jugar" }
+        { archivo: "img/perros/camaron/camaron-durmiendo.jpg", texto: "Siesta después de jugar" },
+        { archivo: "img/perros/camaron/camaron-3.jpg", texto: "Pidiendo mimos" },
+        { archivo: "img/perros/camaron/camaron-4.jpg", texto: "Hora de la siesta" },
+        { archivo: "img/perros/camaron/camaron-y-buddy.jpg", texto: "Siesta compartida con Buddy" }
+      ]
+    },
+    {
+      nombre: "Dory",
+      destacado: true,
+      descripcion: "Siempre bien abrigada para salir de paseo.",
+      fotos: [
+        { archivo: "img/perros/dory/dory-1.jpg", texto: "Dory con su abriguito" },
+        { archivo: "img/perros/dory/dory-2.jpg", texto: "Paseando por el campo" },
+        { archivo: "img/perros/dory/dory-3.jpg", texto: "Olfateándolo todo" },
+        { archivo: "img/perros/dory/dory-4.jpg", texto: "Dory en casa" },
+        { archivo: "img/perros/dory/dory-5.jpg", texto: "Curioseando" }
+      ]
+    },
+    {
+      nombre: "Buddy",
+      descripcion: "Pequeño, pero el rey del sofá.",
+      fotos: [
+        { archivo: "img/perros/buddy/buddy-1.jpg", texto: "Buddy en primer plano" },
+        { archivo: "img/perros/buddy/buddy-2.jpg", texto: "Buddy en el sofá" },
+        { archivo: "img/perros/buddy/buddy-3.jpg", texto: "Acurrucado entre mantas" },
+        { archivo: "img/perros/camaron/camaron-y-buddy.jpg", texto: "De siesta con Camarón" }
+      ]
+    },
+    {
+      nombre: "Pancho",
+      descripcion: "Experto en siestas en su camita.",
+      fotos: [
+        { archivo: "img/perros/pancho/pancho-1.jpg", texto: "Pancho en su camita" },
+        { archivo: "img/perros/pancho/pancho-2.jpg", texto: "Muy a gusto con su abrigo" }
       ]
     }
   ]
