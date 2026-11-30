@@ -41,7 +41,7 @@ window.VILLACAN = {
     {
       nombre: "Klaus",
       destacado: true,
-      descripcion: "Pastor alemán y gran aficionado a los paseos por el campo.",
+      descripcion: "Un bobote grandote al que le encanta comer.",
       fotos: [
         { archivo: "img/perros/klaus/klaus-1.jpg", texto: "¡Posando en el parque!" },
         { archivo: "img/perros/klaus/klaus-2.jpg", texto: "Atento a la cámara" },
@@ -67,7 +67,7 @@ window.VILLACAN = {
     {
       nombre: "Dory",
       destacado: true,
-      descripcion: "Siempre bien abrigada para salir de paseo.",
+      descripcion: "Una perrita mayor con un traje a su estilo.",
       fotos: [
         { archivo: "img/perros/dory/dory-1.jpg", texto: "Dory con su abriguito" },
         { archivo: "img/perros/dory/dory-2.jpg", texto: "Paseando por el campo" },
@@ -78,7 +78,7 @@ window.VILLACAN = {
     },
     {
       nombre: "Buddy",
-      descripcion: "Pequeño, pero el rey del sofá.",
+      descripcion: "El pequeño gran rey del sofá.",
       fotos: [
         { archivo: "img/perros/buddy/buddy-1.jpg", texto: "Buddy en primer plano" },
         { archivo: "img/perros/buddy/buddy-2.jpg", texto: "Buddy en el sofá" },
@@ -88,7 +88,7 @@ window.VILLACAN = {
     },
     {
       nombre: "Pancho",
-      descripcion: "Experto en siestas en su camita.",
+      descripcion: "Experto en siestas y en oler culos.",
       fotos: [
         { archivo: "img/perros/pancho/pancho-1.jpg", texto: "Pancho en su camita" },
         { archivo: "img/perros/pancho/pancho-2.jpg", texto: "Muy a gusto con su abrigo" }
