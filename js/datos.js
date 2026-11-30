@@ -72,8 +72,7 @@ window.VILLACAN = {
         { archivo: "img/perros/dory/dory-1.jpg", texto: "Dory con su abriguito" },
         { archivo: "img/perros/dory/dory-2.jpg", texto: "Paseando por el campo" },
         { archivo: "img/perros/dory/dory-3.jpg", texto: "Olfateándolo todo" },
-        { archivo: "img/perros/dory/dory-4.jpg", texto: "Dory en casa" },
-        { archivo: "img/perros/dory/dory-5.jpg", texto: "Curioseando" }
+        { archivo: "img/perros/dory/dory-4.jpg", texto: "Dory en casa" }
       ]
     },
     {
@@ -82,7 +81,6 @@ window.VILLACAN = {
       fotos: [
         { archivo: "img/perros/buddy/buddy-1.jpg", texto: "Buddy en primer plano" },
         { archivo: "img/perros/buddy/buddy-2.jpg", texto: "Buddy en el sofá" },
-        { archivo: "img/perros/buddy/buddy-3.jpg", texto: "Acurrucado entre mantas" },
         { archivo: "img/perros/camaron/camaron-y-buddy.jpg", texto: "De siesta con Camarón" }
       ]
     },
